@@ -14,3 +14,9 @@ Python, Streamlit, Groq API
 1. pip install -r requirements.txt
 2. Create a .env file containing GROQ_API_KEY=your_key
 3. python -m streamlit run app.py
+
+## Live Demo
+
+Try the application here:
+
+[Open Nandu AI Chatbot](https://nandu-ai-chatbot.streamlit.app)
